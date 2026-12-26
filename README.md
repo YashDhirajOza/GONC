@@ -1,3 +1,5 @@
+# GONC: read NetCDF files in pure Go
+
 <p align="center"><img src="docs/banner.svg" alt="gonc: NetCDF, byte by byte, in pure Go" width="100%"></p>
 
 Ocean floats, weather models and climate archives all speak NetCDF. Reading it from Go usually means calling a C library, and on Windows that means an evening lost to compilers.
@@ -66,4 +68,4 @@ The reader is one file: [`gonc/netcdf.go`](gonc/netcdf.go). Read it next to the 
 
 The next step is small and well defined: read the global attribute list between the dimensions and the variables. `readAttrList` already exists. It needs to be called in the right place, and tested.
 
-Made by [Yash Oza](https://github.com/YashDhirajOza).
+Made by [Yash Oza](https://yash-oza.vercel.app). [More projects](https://yash-oza.vercel.app/projects/).
